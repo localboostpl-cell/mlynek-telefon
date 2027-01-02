@@ -1,7 +1,7 @@
 {
-    "kod":  2,
-    "wersja":  "1.1",
+    "kod":  3,
+    "wersja":  "0.0.3",
     "apk":  "kreator-postow.apk",
-    "sha256":  "4299c43d73f97e7af94e0358e9c7e8ef013b7ff0b8d1831445d1ff57129e4198",
-    "zmiany":  "Aktualizacje prosto z aplikacji."
+    "sha256":  "0d2bcc73ace43add645d2f332cd84d245a174cd11a42eb74b38406121de13801",
+    "zmiany":  "Nowe numery wersji. To nadal wersja testowa."
 }
